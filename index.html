@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaipur Bakers — Freshly Baked Happiness Since 1985</title>
+<meta name="description" content="Jaipur's most loved bakery since 1985. Fresh cakes, ice creams, pizzas, burgers, artisan chocolates & more. Order now!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<header id="navbar">
+  <div class="nav-golden-line"></div>
+  <nav class="nav-inner">
+    <a href="#home" class="nav-logo" onclick="scrollToSection(event, '#home')">
+      <div class="nav-logo-icon"><i data-lucide="cake" style="width:20px;height:20px;"></i></div>
+      <span class="nav-logo-text font-playfair">Jaipur Bakers</span>
+    </a>
+    <div class="nav-desktop">
+      <a href="#home" class="nav-link" onclick="scrollToSection(event, '#home')">Home</a>
+      <a href="#about" class="nav-link" onclick="scrollToSection(event, '#about')">About</a>
+      <a href="#menu" class="nav-link" onclick="scrollToSection(event, '#menu')">Menu</a>
+      <a href="#gallery" class="nav-link" onclick="scrollToSection(event, '#gallery')">Gallery</a>
+      <a href="#contact" class="nav-link" onclick="scrollToSection(event, '#contact')">Contact</a>
+      <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20place%20an%20order%20from%20Jaipur%20Bakers%20%F0%9F%8E%82" target="_blank" rel="noopener noreferrer" class="nav-whatsapp">
+        <i data-lucide="message-circle" style="width:16px;height:16px;"></i> WhatsApp
+      </a>
+      <button class="nav-order-btn" onclick="scrollToSection(null, '#contact')">
+        <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i> Order Now
+      </button>
+    </div>
+    <div class="nav-mobile">
+      <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20place%20an%20order%20from%20Jaipur%20Bakers%20%F0%9F%8E%82" target="_blank" rel="noopener noreferrer" class="nav-mobile-whatsapp" aria-label="WhatsApp">
+        <i data-lucide="message-circle" style="width:20px;height:20px;"></i>
+      </a>
+      <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Open menu">
+        <i data-lucide="menu" style="width:20px;height:20px;"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+<div class="mobile-menu-panel" id="mobilePanel">
+  <div class="mobile-menu-header">
+    <h2 class="font-playfair"><i data-lucide="cake" style="width:24px;height:24px;color:#FFD54F;"></i> Jaipur Bakers</h2>
+    <button class="mobile-menu-close" onclick="toggleMobileMenu()"><i data-lucide="x" style="width:18px;height:18px;"></i></button>
+  </div>
+  <div class="mobile-menu-links">
+    <a href="#home" onclick="scrollToSection(event, '#home'); toggleMobileMenu();">Home</a>
+    <a href="#about" onclick="scrollToSection(event, '#about'); toggleMobileMenu();">About</a>
+    <a href="#menu" onclick="scrollToSection(event, '#menu'); toggleMobileMenu();">Menu</a>
+    <a href="#gallery" onclick="scrollToSection(event, '#gallery'); toggleMobileMenu();">Gallery</a>
+    <a href="#contact" onclick="scrollToSection(event, '#contact'); toggleMobileMenu();">Contact</a>
+  </div>
+  <div class="mobile-menu-footer">
+    <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20place%20an%20order%20from%20Jaipur%20Bakers%20%F0%9F%8E%82" target="_blank" rel="noopener noreferrer" class="mobile-wa-btn">
+      <i data-lucide="message-circle" style="width:20px;height:20px;"></i> WhatsApp Order
+    </a>
+    <button class="mobile-order-btn" onclick="scrollToSection(null, '#contact'); toggleMobileMenu();">
+      <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i> Order Now
+    </button>
+  </div>
+</div>
+
+<!-- ==================== HERO ==================== -->
+<section id="hero">
+  <div class="hero-bg">
+    <img src="bakery/hero-3d-cake.png" alt="">
+    <div class="hero-bg-overlay"></div>
+  </div>
+  <div class="hero-orb hero-orb-1" id="orb1"></div>
+  <div class="hero-orb hero-orb-2" id="orb2"></div>
+  <div class="hero-orb hero-orb-3" id="orb3"></div>
+
+  <!-- Floating emojis -->
+  <div class="hero-emojis">
+    <div class="floating-emoji" style="left:8%;top:20%;animation:floatEmoji 7s ease-in-out infinite;">🧁</div>
+    <div class="floating-emoji" style="left:85%;top:15%;animation:floatEmoji 9s ease-in-out 1s infinite;">🍩</div>
+    <div class="floating-emoji" style="left:15%;top:75%;animation:floatEmoji 8s ease-in-out 2s infinite;">🍪</div>
+    <div class="floating-emoji" style="left:90%;top:70%;animation:floatEmoji 10s ease-in-out 0.5s infinite;">🎂</div>
+    <div class="floating-emoji" style="left:75%;top:85%;animation:floatEmoji 6s ease-in-out 3s infinite;">🍫</div>
+    <div class="floating-emoji" style="left:5%;top:45%;animation:floatEmoji 11s ease-in-out 1.5s infinite;">🍕</div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <i data-lucide="award" class="badge-icon" style="width:16px;height:16px;"></i>
+          <span>Jaipur's Most Loved Bakery Since 1985</span>
+          <i data-lucide="sparkles" class="badge-icon" style="width:16px;height:16px;"></i>
+        </div>
+        <h1 class="hero-title font-playfair">Freshly Baked<br><span class="text-gradient">Happiness</span></h1>
+        <p class="hero-subtitle font-playfair">in the Heart of Jaipur</p>
+        <div class="hero-typing">
+          <span id="typingText"></span><span class="typing-cursor"></span>
+        </div>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary" onclick="scrollToSection(event, '#contact')">
+            Order Now <i data-lucide="arrow-right" style="width:20px;height:20px;"></i>
+          </a>
+          <a href="#menu" class="btn-outline" onclick="scrollToSection(event, '#menu')">
+            <i data-lucide="shopping-bag" style="width:20px;height:20px;"></i> View Menu
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D Cake -->
+      <div class="hero-cake-wrapper" id="cakeWrapper">
+        <div class="cake-3d-container">
+          <div class="cake-3d" id="cake3d">
+            <div class="cake-3d-image">
+              <img src="bakery/hero-3d-cake.png" alt="3D Royal Cake">
+              <div class="cake-gradient"></div>
+            </div>
+            <div class="cake-border-1"></div>
+            <div class="cake-border-2"></div>
+            <div class="cake-ring-gold"></div>
+            <div class="cake-ring-pink"></div>
+            <!-- Orbiting icons -->
+            <div class="cake-orbit-icon" style="top:-12px;right:-12px;width:48px;height:48px;background:linear-gradient(135deg,#FF6F61,#FFD54F);box-shadow:0 4px 16px rgba(255,111,97,0.4);animation:bounce-gentle 2.5s ease-in-out infinite;">
+              <i data-lucide="sparkles" style="width:20px;height:20px;"></i>
+            </div>
+            <div class="cake-orbit-icon" style="bottom:-12px;left:-12px;width:40px;height:40px;background:linear-gradient(135deg,#FFD54F,#FFA726);box-shadow:0 4px 16px rgba(255,213,79,0.4);animation:bounce-gentle 3s ease-in-out 0.5s infinite;">
+              <i data-lucide="cake" style="width:16px;height:16px;"></i>
+            </div>
+            <div class="cake-orbit-icon" style="top:50%;left:-32px;width:32px;height:32px;background:linear-gradient(135deg,#FF6F61,#E64A19);box-shadow:0 4px 16px rgba(255,111,97,0.3);animation:bounce-gentle 3.5s ease-in-out 1s infinite;">
+              <i data-lucide="heart" style="width:14px;height:14px;fill:white;"></i>
+            </div>
+            <div class="cake-orbit-icon" style="top:-8px;left:25%;width:24px;height:24px;background:linear-gradient(135deg,#FFD54F,#FF6F61);box-shadow:0 4px 16px rgba(0,0,0,0.2);animation:bounce-gentle 2s ease-in-out 1.5s infinite;">
+              <i data-lucide="award" style="width:12px;height:12px;"></i>
+            </div>
+            <div class="cake-glow-1"></div>
+            <div class="cake-glow-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <i data-lucide="chevron-down" style="width:20px;height:20px;"></i>
+  </div>
+</section>
+
+<!-- ==================== MARQUEE ==================== -->
+<div class="marquee-banner">
+  <div class="marquee-track">
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Fresh Cakes <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Creamy Ice Cream <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Hot Pizza <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Juicy Burgers <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Artisan Bread <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Premium Chocolates <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Flaky Patties <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Fresh Cakes <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Creamy Ice Cream <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Hot Pizza <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Juicy Burgers <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Artisan Bread <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Premium Chocolates <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Flaky Patties <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Fresh Cakes <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Creamy Ice Cream <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Hot Pizza <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Juicy Burgers <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Artisan Bread <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Premium Chocolates <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Flaky Patties <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Fresh Cakes <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Creamy Ice Cream <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Hot Pizza <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Juicy Burgers <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Artisan Bread <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Premium Chocolates <span class="star">✦</span></span>
+    <span class="marquee-item"><i data-lucide="cake" style="width:16px;height:16px;"></i> Flaky Patties <span class="star">✦</span></span>
+  </div>
+</div>
+
+<!-- ==================== ABOUT SECTION ==================== -->
+<section id="about">
+  <div style="position:absolute;inset:0;" class="decoration-dots" style="opacity:0.2;"></div>
+  <div class="max-w-7xl" style="padding:0 16px;position:relative;">
+    <div style="max-width:1280px;margin:0 auto;padding:0 16px;position:relative;">
+      <div class="about-grid">
+        <div class="reveal-left">
+          <div class="about-image-wrap">
+            <div class="about-image-border"></div>
+            <div class="about-image-container">
+              <img src="bakery/about-3d.png" alt="Our bakery">
+            </div>
+            <div class="about-badge">
+              <div class="value">35+</div>
+              <div class="label">Years</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-heading reveal" style="text-align:left;">
+            <span class="label dark">✦ Explore Our ✦</span>
+            <h2 class="dark font-playfair">Our Story</h2>
+            <p class="subtitle dark" style="margin:0;">A legacy of love, flour, and sugar</p>
+          </div>
+          <div class="about-text reveal-right">
+            <p>It all began in 1985 on MI Road, Jaipur. Our founder, Shri Ramesh Ji, had a simple dream — to bring the warmth of freshly baked goods to every home in the Pink City. Armed with recipes passed down through generations, he started baking cakes that people would remember forever.</p>
+            <p>Today, three decades later, Jaipur Bakers has grown into a beloved institution. Our menu expanded from cakes to pizzas, burgers, ice creams, and artisan chocolates — but our philosophy remains: fresh ingredients, baked with love, served with a smile.</p>
+            <p class="quote">"We don't just bake food — we bake memories."</p>
+            <div class="about-stats">
+              <div class="about-stat"><div class="icon">🎂</div><div class="value font-playfair">35+</div><div class="label">Years</div></div>
+              <div class="about-stat"><div class="icon">🍰</div><div class="value font-playfair">50+</div><div class="label">Items</div></div>
+              <div class="about-stat"><div class="icon">❤️</div><div class="value font-playfair">10K+</div><div class="label">Customers</div></div>
+              <div class="about-stat"><div class="icon">🌿</div><div class="value font-playfair">100%</div><div class="label">Fresh</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SIGNATURE SECTION ==================== -->
+<section class="signature-section">
+  <div class="signature-radial-1"></div>
+  <div class="signature-radial-2"></div>
+  <div class="max-w-7xl" style="padding:0 16px;position:relative;z-index:1;">
+    <div class="section-heading reveal">
+      <span class="label light">✦ Explore Our ✦</span>
+      <h2 class="light font-playfair">Signature Creations</h2>
+      <p class="subtitle light">Exclusive masterpieces crafted with the finest ingredients</p>
+      <div class="divider"></div>
+    </div>
+    <div class="signature-grid">
+      <div class="reveal" style="transition-delay:0s;">
+        <div class="signature-card">
+          <div class="signature-card-image">
+            <img src="bakery/sig-royal-3d.png" alt="Royal Jaipur Cake">
+            <div class="overlay"></div>
+            <div class="signature-bestseller-badge"><i data-lucide="award" style="width:12px;height:12px;"></i> Bestseller</div>
+            <div class="signature-price font-playfair">₹1200</div>
+          </div>
+          <div class="signature-card-body">
+            <h3 class="font-playfair">Royal Jaipur Cake</h3>
+            <p>Three-tier cake with saffron, rose, and pistachio layers. Edible gold leaf crown.</p>
+            <div class="signature-fav">
+              <i data-lucide="heart" style="width:16px;height:16px;fill:#FF6F61;"></i> Customer Favorite
+              <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s;">
+        <div class="signature-card">
+          <div class="signature-card-image">
+            <img src="bakery/sig-pastry-3d.png" alt="Pink City Pastry">
+            <div class="overlay"></div>
+            <div class="signature-bestseller-badge"><i data-lucide="award" style="width:12px;height:12px;"></i> Bestseller</div>
+            <div class="signature-price font-playfair">₹350</div>
+          </div>
+          <div class="signature-card-body">
+            <h3 class="font-playfair">Pink City Pastry</h3>
+            <p>Rose-flavored pastry with almond cream, raspberry coulis, and pista dust.</p>
+            <div class="signature-fav">
+              <i data-lucide="heart" style="width:16px;height:16px;fill:#FF6F61;"></i> Customer Favorite
+              <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.4s;">
+        <div class="signature-card">
+          <div class="signature-card-image">
+            <img src="bakery/sig-truffle-3d.png" alt="Maharaja Truffle">
+            <div class="overlay"></div>
+            <div class="signature-bestseller-badge"><i data-lucide="award" style="width:12px;height:12px;"></i> Bestseller</div>
+            <div class="signature-price font-playfair">₹500</div>
+          </div>
+          <div class="signature-card-body">
+            <h3 class="font-playfair">Maharaja Truffle</h3>
+            <p>Award-winning dark chocolate truffle infused with cardamom and gold dust.</p>
+            <div class="signature-fav">
+              <i data-lucide="heart" style="width:16px;height:16px;fill:#FF6F61;"></i> Customer Favorite
+              <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MENU SECTION ==================== -->
+<section id="menu">
+  <div style="position:absolute;inset:0;" class="decoration-dots" style="opacity:0.1;"></div>
+  <div style="max-width:1280px;margin:0 auto;padding:0 16px;position:relative;">
+    <div class="section-heading reveal">
+      <span class="label dark">✦ Explore Our ✦</span>
+      <h2 class="dark font-playfair">Our Delicious Menu</h2>
+      <p class="subtitle dark">Handcrafted with love — explore our selection</p>
+      <div class="divider"></div>
+    </div>
+    <div class="menu-categories reveal" id="menuCategories">
+      <button class="menu-cat-btn active" data-cat="All">All</button>
+      <button class="menu-cat-btn" data-cat="Cakes">Cakes</button>
+      <button class="menu-cat-btn" data-cat="Ice Creams">Ice Creams</button>
+      <button class="menu-cat-btn" data-cat="Pizza">Pizza</button>
+      <button class="menu-cat-btn" data-cat="Burgers">Burgers</button>
+      <button class="menu-cat-btn" data-cat="Patties">Patties</button>
+      <button class="menu-cat-btn" data-cat="Chocolates">Chocolates</button>
+      <button class="menu-cat-btn" data-cat="Bread">Bread</button>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ==================== TESTIMONIALS SECTION ==================== -->
+<section class="testimonials-section">
+  <div style="max-width:1280px;margin:0 auto;padding:0 16px;">
+    <div class="section-heading reveal">
+      <span class="label light">✦ Testimonials ✦</span>
+      <h2 class="light font-playfair">What Customers Say</h2>
+      <p class="subtitle light">Don't take our word — hear from our patrons</p>
+      <div class="divider"></div>
+    </div>
+    <div class="testimonial-carousel" id="testimonialCarousel">
+      <div class="testimonial-card">
+        <div class="testimonial-quote-mark">"</div>
+        <p class="testimonial-text" id="testimonialText"></p>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:12px;">
+          <div class="testimonial-avatar" id="testimonialAvatar"></div>
+          <h4 class="testimonial-name font-playfair" id="testimonialName"></h4>
+          <p class="testimonial-role" id="testimonialRole"></p>
+          <div class="testimonial-stars" id="testimonialStars"></div>
+        </div>
+      </div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== GALLERY SECTION ==================== -->
+<section id="gallery">
+  <div style="max-width:1280px;margin:0 auto;padding:0 16px;">
+    <div class="section-heading reveal">
+      <span class="label dark">✦ Explore Our ✦</span>
+      <h2 class="dark font-playfair">Sweet Moments</h2>
+      <p class="subtitle dark">A glimpse into our world of baking</p>
+      <div class="divider"></div>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" aria-label="Close"><i data-lucide="x" style="width:24px;height:24px;"></i></button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- ==================== CONTACT SECTION ==================== -->
+<section id="contact">
+  <div style="position:absolute;inset:0;" class="decoration-dots" style="opacity:0.1;"></div>
+  <div style="max-width:1280px;margin:0 auto;padding:0 16px;position:relative;">
+    <div class="section-heading reveal">
+      <span class="label dark">✦ Explore Our ✦</span>
+      <h2 class="dark font-playfair">Place Your Order</h2>
+      <p class="subtitle dark">Fill the form and we'll get back to you</p>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-form-wrap reveal">
+      <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label class="form-label">Full Name <span class="required">*</span></label>
+          <input type="text" class="form-input" id="formName" placeholder="Enter your name">
+          <div class="form-error" id="errorName"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Phone <span class="required">*</span></label>
+            <input type="tel" class="form-input" id="formPhone" placeholder="10-digit number">
+            <div class="form-error" id="errorPhone"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email <span class="required">*</span></label>
+            <input type="email" class="form-input" id="formEmail" placeholder="your@email.com">
+            <div class="form-error" id="errorEmail"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Order Type <span class="required">*</span></label>
+          <select class="form-select" id="formItem">
+            <option value="">Select an item</option>
+            <option>Chocolate Truffle Cake</option>
+            <option>Red Velvet Cake</option>
+            <option>Butterscotch Cake</option>
+            <option>Black Forest Cake</option>
+            <option>Custom Cake</option>
+            <option>Pastries & Puffs</option>
+            <option>Pizza</option>
+            <option>Burgers</option>
+            <option>Ice Cream Box</option>
+            <option>Chocolates</option>
+            <option>Bread</option>
+            <option>Other</option>
+          </select>
+          <div class="form-error" id="errorItem"></div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message (optional)</label>
+          <textarea class="form-textarea" id="formMessage" placeholder="Special requests? Custom cake details?" rows="4"></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="formSubmit">
+          <i data-lucide="send" style="width:20px;height:20px;"></i> Place Order
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Toast notification -->
+<div class="toast" id="toast">
+  <h4 id="toastTitle"></h4>
+  <p id="toastMessage"></p>
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div style="max-width:1280px;margin:0 auto;padding:0 16px;">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+          <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#FF6F61,#FFD54F);display:flex;align-items:center;justify-content:center;">
+            <i data-lucide="cake" style="width:20px;height:20px;color:white;"></i>
+          </div>
+          <span class="font-playfair" style="font-size:20px;font-weight:700;color:white;">Jaipur Bakers</span>
+        </div>
+        <p>Crafting happiness since 1985. Every bite tells a story from the Pink City.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width:16px;height:16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width:16px;height:16px;"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter" style="width:16px;height:16px;"></i></a>
+          <a href="tel:+919876543210" aria-label="Phone"><i data-lucide="phone" style="width:16px;height:16px;"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="font-playfair">Quick Links</h4>
+        <ul>
+          <li><a href="#home" onclick="scrollToSection(event,'#home')">Home</a></li>
+          <li><a href="#about" onclick="scrollToSection(event,'#about')">About</a></li>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Menu</a></li>
+          <li><a href="#gallery" onclick="scrollToSection(event,'#gallery')">Gallery</a></li>
+          <li><a href="#contact" onclick="scrollToSection(event,'#contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="font-playfair">Specialties</h4>
+        <ul>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Custom Cakes</a></li>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Artisan Bread</a></li>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Premium Chocolates</a></li>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Fresh Ice Creams</a></li>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Gourmet Pizza</a></li>
+          <li><a href="#menu" onclick="scrollToSection(event,'#menu')">Celebration Cakes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="font-playfair">Contact</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon pink"><i data-lucide="map-pin" style="width:18px;height:18px;"></i></div>
+          <div class="footer-contact-text">
+            <h5>Address</h5>
+            <p>MI Road, Jaipur,<br>Rajasthan 302001</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon gold"><i data-lucide="phone" style="width:18px;height:18px;"></i></div>
+          <div class="footer-contact-text">
+            <h5>Phone</h5>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon pink"><i data-lucide="mail" style="width:18px;height:18px;"></i></div>
+          <div class="footer-contact-text">
+            <h5>Email</h5>
+            <p>hello@jaipurbakers.com</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon gold"><i data-lucide="clock" style="width:18px;height:18px;"></i></div>
+          <div class="footer-contact-text">
+            <h5>Hours</h5>
+            <p>Mon-Sat: 8AM–10PM<br>Sunday: 9AM–9PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Jaipur Bakers. All rights reserved. Made with ❤️ in Jaipur.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <i data-lucide="chevron-up" style="width:24px;height:24px;"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
